@@ -1,0 +1,8 @@
+{
+  "name": "fixture-not-adonis",
+  "type": "module",
+  "imports": {
+    "#controllers/*": "./app/controllers/*.js"
+  },
+  "dependencies": {}
+}

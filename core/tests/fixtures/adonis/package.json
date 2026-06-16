@@ -1,0 +1,10 @@
+{
+  "name": "fixture-adonis",
+  "type": "module",
+  "imports": {
+    "#controllers/*": "./app/controllers/*.js"
+  },
+  "dependencies": {
+    "@adonisjs/core": "6.0.0"
+  }
+}

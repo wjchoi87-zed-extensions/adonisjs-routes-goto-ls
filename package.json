@@ -1,0 +1,41 @@
+{
+  "name": "@wjchoi87/adonisjs-routes-goto-ls",
+  "version": "0.2.0",
+  "description": "Micro LSP for AdonisJS route tuple Go to Definition support",
+  "license": "MIT",
+  "private": false,
+  "type": "commonjs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wjchoi87-zed-extensions/adonisjs-routes-goto-ls.git"
+  },
+  "bin": {
+    "adonisjs-routes-goto-ls": "./dist/cli.js"
+  },
+  "files": [
+    "dist/cli.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "prepack": "npm run build",
+    "build": "tsup --config tsup.config.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test:core": "vitest run core/tests",
+    "test:smoke": "npm run build && vitest run tests/smoke.test.ts",
+    "test": "npm run test:core && npm run test:smoke"
+  },
+  "dependencies": {
+    "vscode-languageserver": "^9.0.1",
+    "vscode-languageserver-textdocument": "^1.0.12"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.25",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.9"
+  },
+  "overrides": {
+    "esbuild": "^0.28.1"
+  }
+}
